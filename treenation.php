@@ -15,7 +15,7 @@ class Treenation extends Module
         $this->name = 'treenation';
         $this->tab = 'front_office_features';
         $this->version = '1.0.0';
-        $this->author = 'Utopig Studio';
+        $this->author = 'Tree-Nation';
         $this->need_instance = 0;
         $this->ps_versions_compliancy = array('min' => '1.6', 'max' => _PS_VERSION_);
         $this->bootstrap = true;

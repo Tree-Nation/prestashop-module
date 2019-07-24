@@ -4,7 +4,7 @@
 	<displayName><![CDATA[Treenation]]></displayName>
 	<version><![CDATA[1.0.0]]></version>
 	<description><![CDATA[Webhook to process orders into Treenation website.]]></description>
-	<author><![CDATA[Utopig Studio]]></author>
+	<author><![CDATA[Tree-Nation]]></author>
 	<tab><![CDATA[front_office_features]]></tab>
 	<confirmUninstall><![CDATA[Are you sure you want to uninstall?]]></confirmUninstall>
 	<is_configurable>1</is_configurable>
