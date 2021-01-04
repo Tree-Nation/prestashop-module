@@ -17,7 +17,7 @@ class Treenation extends Module
         $this->version = '1.1.0';
         $this->author = 'Tree-Nation';
         $this->need_instance = 0;
-        $this->ps_versions_compliancy = array('min' => '1.7', 'max' => _PS_VERSION_);
+        $this->ps_versions_compliancy = array('min' => '1.6', 'max' => _PS_VERSION_);
         $this->bootstrap = true;
 
         $config = Configuration::getMultiple(['TREENATION_ID','TREENATION_URL']);
