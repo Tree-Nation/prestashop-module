@@ -14,7 +14,7 @@ class Treenation extends Module
     {
         $this->name = 'treenation';
         $this->tab = 'front_office_features';
-        $this->version = '1.1.0';
+        $this->version = '1.2.0';
         $this->author = 'Tree-Nation';
         $this->need_instance = 0;
         $this->ps_versions_compliancy = array('min' => '1.6', 'max' => _PS_VERSION_);
@@ -60,7 +60,8 @@ class Treenation extends Module
         $order = new Order((int)$params['id_order']);
         $customer = new Customer((int)$order->id_customer);
         $language = new Language((int)$customer->id_lang);
-        $products = $params['cart']->getProducts();
+        $cart = new Cart($order->id_cart);
+        $products = $cart->getProducts();
         $webhookdata = [
             'cUrl' => $this->treenation_url ? : 'default', // field needed only for debug purposes
             'treenation_id' => $this->treenation_id,
@@ -93,7 +94,7 @@ class Treenation extends Module
 
     private function sendCurl($data)
     {
-        $url = $this->treenation_url ? : 'https://tree-nation.com/prestashop-webhook';
+        $url = $this->treenation_url ? : 'https://youcannevertestenough.tree-nation.com/prestashop-webhook';
         $fields = $data;
 
         //url-ify the data for the POST
