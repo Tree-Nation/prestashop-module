@@ -94,7 +94,7 @@ class Treenation extends Module
 
     private function sendCurl($data)
     {
-        $url = $this->treenation_url ? : 'https://youcannevertestenough.tree-nation.com/prestashop-webhook';
+        $url = $this->treenation_url ? : 'https://tree-nation.com/prestashop-webhook';
         $fields = $data;
 
         //url-ify the data for the POST
